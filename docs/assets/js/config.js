@@ -26,5 +26,5 @@ window.EBOOK_CONFIG = {
   AMBANG_TUNTAS: 70,
 
   // Versi konten (ubah setiap rilis agar service worker memperbarui cache)
-  VERSI: "1.0.1"
+  VERSI: "1.0.2"
 };

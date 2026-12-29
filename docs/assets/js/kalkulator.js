@@ -52,8 +52,8 @@
       <text x="4" y="15" font-size="15" fill="currentColor">${esc(o.judul || "")}</text>
       <line x1="${pl}" x2="${W - pr}" y1="${sy(0)}" y2="${sy(0)}" stroke="#94A3B8"/>
       <path d="${isi}" fill="${o.warna}" fill-opacity=".18"/><path d="${d}" fill="none" stroke="${o.warna}" stroke-width="2"/>
-      <text x="${pl - 4}" y="${sy(y1) + 4}" font-size="14" text-anchor="end" fill="currentColor">${fmt(o.balik ? y0 : y1, 1)}</text>
-      <text x="${pl - 4}" y="${sy(y0) + 4}" font-size="14" text-anchor="end" fill="currentColor">${fmt(o.balik ? y1 : y0, 1)}</text>
+      <text x="${pl - 4}" y="${sy(y1) + 4}" font-size="14" text-anchor="end" fill="currentColor">${fmt(y1, 1)}</text>
+      <text x="${pl - 4}" y="${sy(y0) + 4}" font-size="14" text-anchor="end" fill="currentColor">${fmt(y0, 1)}</text>
       <text x="${W - pr}" y="${H - 6}" font-size="10" text-anchor="end" fill="currentColor">x (m)</text>${lab}</svg>`;
   }
 
