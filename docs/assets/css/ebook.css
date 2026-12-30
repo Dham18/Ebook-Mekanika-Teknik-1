@@ -95,6 +95,12 @@ main.isi { min-width: 0; }
 .kotak .jawab { color: var(--c-primary); font-weight: 600; }
 :root[data-tema="gelap"] .kotak .jawab { color: #4ADE80; }
 
+/* Video YouTube */
+.kotak--video { --warna: var(--c-oranye); max-width: 760px; }
+.video { aspect-ratio: 16 / 9; margin: 10px 0; border-radius: var(--radius-sm); overflow: hidden; background: #0B1222; }
+.video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video__tautan { font-size: 14px; }
+
 /* Rumus */
 .rumus { margin: 14px 0 6px; padding: 12px; border-radius: var(--radius-sm); background: var(--surface); border: 1px dashed var(--surface-border); overflow-x: auto; text-align: center; }
 .rumus + p { font-size: 14px; }
@@ -213,7 +219,7 @@ main.isi { min-width: 0; }
   body { background: #fff !important; color: #000; }
   .tata { display: block; padding: 0; }
   .kotak, .kalk, .soal, .ar-kotak { break-inside: avoid; box-shadow: none; }
-  .ar-kotak model-viewer { display: none; }
+  .ar-kotak model-viewer, .video { display: none; }
   .umpan[hidden] { display: block !important; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10px; }
 }

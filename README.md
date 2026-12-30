@@ -1,6 +1,6 @@
 # E-Book Interaktif "Mekanika Teknik 1" (SIP3115)
 
-Penulis & pemegang hak cipta: **Dham** · D3 Teknik Sipil, Politeknik Negeri Padang · Versi 1.0.2
+Penulis & pemegang hak cipta: **Dham** · D3 Teknik Sipil, Politeknik Negeri Padang · Versi 1.0.3
 
 | Folder | Isi |
 |---|---|

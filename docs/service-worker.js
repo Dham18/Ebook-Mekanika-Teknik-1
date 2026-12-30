@@ -5,7 +5,7 @@
    semua pustaka (KaTeX, model-viewer, qrcode, huruf) sudah lokal di assets/vendor,
    sehingga e-book dapat dibaca penuh tanpa internet (kecuali AI Tutor). Ubah VERSI setiap rilis agar cache diperbarui.
    ========================================================= */
-const VERSI = "mt1-v1.0.2";
+const VERSI = "mt1-v1.0.3";
 const BERKAS = [
  "ar/bab-01.html",
  "ar/bab-02.html",
